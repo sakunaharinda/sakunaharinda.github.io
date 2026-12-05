@@ -1,0 +1,20 @@
+5 December 2026
+
+Kia ora,
+
+I am writing to apply for the AI Engineer position at TVNZ. My strongest fit is the combination of Python and TypeScript development, API integration, agentic AI and RAG workflows, automated testing and CI/CD. I am particularly drawn to the focus on turning prioritised AI ideas into practical solutions through reuse, proven patterns and sound engineering, with security and maintainability considered throughout delivery.
+
+I bring over five years of combined industry and applied research experience and a PhD in Computer Science from the University of Auckland. As Founding ML Engineer at Helixar.ai, I build AI agent governance and runtime security capabilities using Python, TypeScript, LangChain and MCP. My work spans agent identity, scope enforcement, runtime monitoring and delegation provenance, giving me a practical understanding of the controls needed when AI agents interact with business systems and data.
+
+My doctoral research involved building language-model pipelines that turn natural-language requirements into structured, validated access-control policies. This included retrieval, generation, evaluation, human feedback, and automatic error detection and recovery. Evaluating the work with 19 professional policy implementers reinforced the importance of testing AI against real user workflows and making its outputs understandable and verifiable.
+
+My software engineering roles provide a strong foundation in integration, observability and delivery. At Axiata Digital Labs, I built and maintained Java and Spring Boot APIs for customer-facing telecommunications services and developed an OpenTelemetry and machine-learning anomaly detection system that identified more than 300 critical production anomalies. At H2O.ai, I designed Python-based test automation pipelines, led the architecture of a reusable automation framework and integrated testing into CI/CD, helping improve release velocity by approximately 30%.
+
+I have also taken Marigold, a full-stack wedding planning application, from concept to deployment, and published Ragatouille, a practical guide to RAG and agent workflows using LangGraph and Neo4j. These projects reflect my interest in complete, usable solutions and in documenting patterns that others can understand and reuse. My teaching experience has further strengthened my ability to explain technical decisions and share knowledge clearly.
+
+My hands-on AWS experience is with S3 in personal projects. I would need to deepen my experience with the other AWS services in your stack, and I am keen to extend that foundation while learning the platforms and product-based AI tools that best suit TVNZ’s use cases.
+
+I would welcome the opportunity to work with your AI Product Owner and senior engineers to turn prioritised use cases into secure, testable and maintainable AI solutions. Thank you for considering my application.
+
+Ngā mihi,
+Sakuna Jayasundara, PhD
